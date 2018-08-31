@@ -2,7 +2,7 @@
 * Have arrived from ___, ___, and ___.  
 * Still waiting on large orders from Friends of Buford Park and Heritage
 
-### Burn box needs to be built.  Need to talk to John at the machine shop about where to get the steel, order it pre-cut online, and have someone help me weld it up in the shop in the next couple weeks.
+Burn box needs to be built.  Need to talk to John at the machine shop about where to get the steel, order it pre-cut online, and have someone help me weld it up in the shop in the next couple weeks.
 
 ### Need to order:
 * Field fire extinguisher
