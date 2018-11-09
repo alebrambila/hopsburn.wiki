@@ -1,0 +1,1 @@
+Notes include status updates, plans, evolving project description, and field notes.
